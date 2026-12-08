@@ -2,7 +2,7 @@
 
 Data analyst and designer based in Marblehead, Massachusetts.
 
-- Completing a master's in Data Analytics at Indiana Wesleyan University (expected August 2027)
+- Completing a MBA in Data Analytics at Indiana Wesleyan University (expected August 2027)
 - B.A. in Visual Arts (Graphic Design) with a minor in Computer Science, Alabama A&M University
 - Founder of Vences Creations, a tennis coaching, content and apparel brand
 - Former NCAA Division I tennis player, now working in racquets operations at a private club
